@@ -22,7 +22,7 @@
     "@hono/node-server": "^2.1.11",
     "@tavrn/bot": "github:just-tavrn/tavrn-js#ce905e164328c30bb69a5a1632367796a000d375&path:bot",
     "@tavrn/sdk": "github:just-tavrn/tavrn-js#ce905e164328c30bb69a5a1632367796a000d375&path:sdk",
-    "hono": "^4.13.23",
+    "hono": "^4.13.26",
     "nodemailer": "^10.6.2",
     "tsx": "^4.23.15",
     "zod": "^4.6.7"
