@@ -173,7 +173,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: ^2.1.11
-        version: 2.1.11(hono@4.13.23)
+        version: 2.1.11(hono@4.13.26)
       '@tavrn/bot':
         specifier: github:just-tavrn/tavrn-js#ce905e164328c30bb69a5a1632367796a000d375&path:bot
         version: https://codeload.github.com/just-tavrn/tavrn-js/tar.gz/ce905e164328c30bb69a5a1632367796a000d375#path:bot
@@ -181,8 +181,8 @@ importers:
         specifier: github:just-tavrn/tavrn-js#ce905e164328c30bb69a5a1632367796a000d375&path:sdk
         version: https://codeload.github.com/just-tavrn/tavrn-js/tar.gz/ce905e164328c30bb69a5a1632367796a000d375#path:sdk
       hono:
-        specifier: ^4.13.23
-        version: 4.13.23
+        specifier: ^4.13.26
+        version: 4.13.26
       nodemailer:
         specifier: ^10.6.2
         version: 10.6.2
@@ -892,8 +892,8 @@ packages:
     resolution: {integrity: sha512-tFm+GaLBgo6o0awHnvHaNoraVo27qJ+2tZEtZ+cIa08hXbeitrxAJajLI05hsUy/2/YTKcUjQYzHe5mCcraLBw==}
     engines: {node: '>=20.0.0'}
 
-  hono@4.13.23:
-    resolution: {integrity: sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg==}
+  hono@4.13.26:
+    resolution: {integrity: sha512-VHFrQfA69ha3J0bpxZ0P0GgoKVv6vMH6kmhYC5jmWfRrDt3z5GspR7UrCSyDAc63reI9VvsfdWvPUXjzNU3xYQ==}
     engines: {node: '>=16.9.0'}
 
   jiti@2.7.0:
@@ -1290,9 +1290,9 @@ snapshots:
 
   '@fontsource-variable/inter@5.3.0': {}
 
-  '@hono/node-server@2.1.11(hono@4.13.23)':
+  '@hono/node-server@2.1.11(hono@4.13.26)':
     dependencies:
-      hono: 4.13.23
+      hono: 4.13.26
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
@@ -1654,7 +1654,7 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  hono@4.13.23: {}
+  hono@4.13.26: {}
 
   jiti@2.7.0: {}
 
